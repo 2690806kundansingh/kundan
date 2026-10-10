@@ -18,7 +18,7 @@ src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7IZQFJLZowL61yI5KzcN
 - working on AI-fitness-app
 - 🤝 Working on **Smart Workforce – AI Automation**
 - 💻 Full-Stack (java) (MERN) Developer
-- ☁️ AWS, Docker
+- ☁️ AWS, Docker,CI-CD,Github Action
 - 🧠 Backend APIs & System Design
 - 🎯 Open for Software / Java FullStack
 
