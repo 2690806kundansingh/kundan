@@ -55,7 +55,7 @@ src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7IZQFJLZowL61yI5KzcN
 </a>
 </p>
 
-📧 **Email:** Chandansingh2690806@gmail.com
+📧 **Email:** workbusy2690806@gmail.com
 
 ---
 
